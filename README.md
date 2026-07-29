@@ -19,7 +19,7 @@ This repository holds the **core gameplay scripts**. The full Unity project (sce
 ## Related
 
 A hackathon build that reused and reworked these systems under a 24-hour deadline lives in
-[tamuhack25-team-project](https://github.com/LALALOLO123/tamuhack25-team-project).
+[tamuhack25-team-project](https://github.com/jiacheng-fu/tamuhack25-team-project).
 
 ## Stack
 
