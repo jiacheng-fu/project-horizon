@@ -1,5 +1,7 @@
 # Project Horizon
 
+> **This project is now [Lanterns of Halewick](https://github.com/jiacheng-fu/lanterns-of-halewick).** The scripts below were moved there, and this repository is kept as a read-only archive.
+
 A narrative exploration game built solo in **Unity / C#** — branching storyline, third-person traversal, and dialogue-driven progression. In development since August 2023.
 
 This repository holds the **core gameplay scripts**. The full Unity project (scenes, art, animation controllers) lives outside version control for now; these are the systems that drive it.
@@ -19,7 +21,7 @@ This repository holds the **core gameplay scripts**. The full Unity project (sce
 ## Related
 
 A hackathon build that reused and reworked these systems under a 24-hour deadline lives in
-[tamuhack25-team-project](https://github.com/jiacheng-fu/tamuhack25-team-project).
+[financial-quest-prototype](https://github.com/jiacheng-fu/financial-quest-prototype).
 
 ## Stack
 
